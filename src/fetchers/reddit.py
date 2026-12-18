@@ -17,7 +17,7 @@ def fetch_reddit() -> List[Dict[str, Any]]:
     user_agent = os.getenv("REDDIT_USER_AGENT")
 
     if not client_id or not client_secret or client_id == "your_reddit_client_id":
-        logger.error("Reddit API credentials missing or invalid. Please check .env file.")
+        logger.warning("Reddit API credentials not set, skipping Reddit. Add them to .env to enable it.")
         return []
 
     try:

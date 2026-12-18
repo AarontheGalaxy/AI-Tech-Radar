@@ -2,10 +2,9 @@ import webbrowser
 from datetime import datetime
 from textual.app import App, ComposeResult
 from textual.widgets import Header, Footer, ListView, ListItem, Label, Static, Markdown
-from textual.containers import Container, Horizontal, Vertical, ScrollableContainer
+from textual.containers import Container, ScrollableContainer
 from textual.binding import Binding
 from textual.reactive import reactive
-from textual.message import Message
 from rich.text import Text
 
 class SourceBadge(Static):

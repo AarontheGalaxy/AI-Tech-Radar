@@ -6,7 +6,7 @@ A Python CLI tool that automatically fetches the latest tech and AI news from mu
 
 ## Features
 
-- **Multi-source Fetching**: Aggregates top daily content from Hacker News, Arxiv, GitHub Trending, and Dev.to.
+- **Multi-source Fetching**: Aggregates top daily content from Hacker News, Arxiv, GitHub Trending and Dev.to, plus Reddit when API credentials are set.
 - **Local AI Processing**: Uses Ollama (Llama 3.1) locally to summarize and rank the news. No API costs!
 - **Smart Deduplication**: Identifies and removes duplicate news across different platforms.
 - **Fast & Concurrent**: Fetches from all sources in parallel using multithreading.
@@ -44,9 +44,12 @@ ai-tech-radar/
 │   │   └── summarizer.py
 │   ├── interactive.py
 │   └── main.py
+├── tests/
 ├── reports/
 ├── .env.example
 ├── .gitignore
+├── LICENSE
+├── pytest.ini
 ├── requirements.txt
 ├── run.sh
 ├── run.bat
@@ -95,7 +98,7 @@ ai-tech-radar/
      cp .env.example .env
      ```
 
-   - Fill in your Reddit credentials in `.env`.
+   - Optionally fill in your Reddit credentials in `.env`. Without them the Reddit source is skipped and the other sources still run.
 
 ## How to get Reddit API Credentials
 
@@ -154,6 +157,6 @@ When launched in interactive mode, the app provides a split-screen dashboard:
 
 ## License
 
-MIT License
+MIT License, see [LICENSE](LICENSE).
 🐢
 AarontheGalaxy
